@@ -43,7 +43,7 @@ TicketPilot and Belegprüfer are my own projects, published as open source only.
 | Repository | What it is |
 | --- | --- |
 | [ticketpilot-ai-support-agent](https://github.com/gerrywalter-ai-engineering/ticketpilot-ai-support-agent) | AI customer-support agent that resolves tickets end to end (refunds, plan changes, invoices) under a deterministic policy engine: 10/10 attacks blocked, 0 unsafe actions, eval gate in CI |
-| [belegpruefer-invoice-audit-agent](https://github.com/gerrywalter-ai-engineering/belegpruefer-invoice-audit-agent) | AI document agent that audits invoices and contracts with proof for every field (page + quote), deterministic VAT, total and IBAN checks, contract risk flags |
+| [belegpruefer-invoice-audit-agent](https://github.com/gerrywalter-ai-engineering/belegpruefer-invoice-audit-agent) | AI document agent that audits invoices and contracts with proof for every field (page + quote), deterministic VAT, total, IBAN and duplicate checks, contract risk flags. Held-out F1 0.93 / 0.98, evidence precision 0.999, $0.0006 per document; runs offline with local models |
 | [lizard-llm-community](https://github.com/gerrywalter-ai-engineering/lizard-llm-community) | Open-source edition of the local inference runtime (Apache-2.0) |
 | [jbwhisper-community](https://github.com/gerrywalter-ai-engineering/jbwhisper-community) | Open-source edition of the interview-practice app (Apache-2.0) |
 
