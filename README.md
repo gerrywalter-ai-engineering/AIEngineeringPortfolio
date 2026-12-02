@@ -40,8 +40,8 @@ My focus is the engineering around the model call: retrieval that finds the righ
 
 | Repository | What it is |
 | --- | --- |
-| [ticketpilot](https://github.com/gerrywalter-ai-engineering/ticketpilot) | Support agent with a deterministic policy engine (10/10 attacks blocked, 0 unsafe actions), evals with CI gate, LLM gateway across OpenAI, OpenRouter, Ollama, lizard-llm and vLLM |
-| [belegpruefer](https://github.com/gerrywalter-ai-engineering/belegpruefer) | Invoice and contract analysis with verified evidence for every field (planning phase) |
+| [ticketpilot-ai-support-agent](https://github.com/gerrywalter-ai-engineering/ticketpilot-ai-support-agent) | AI customer-support agent that resolves tickets end to end (refunds, plan changes, invoices) under a deterministic policy engine: 10/10 attacks blocked, 0 unsafe actions, eval gate in CI |
+| [belegpruefer-invoice-audit-agent](https://github.com/gerrywalter-ai-engineering/belegpruefer-invoice-audit-agent) | AI document agent that audits invoices and contracts with proof for every field (page + quote), deterministic VAT, total and IBAN checks, contract risk flags |
 | [lizard-llm-community](https://github.com/gerrywalter-ai-engineering/lizard-llm-community) | Open-source edition of the local inference runtime (Apache-2.0) |
 | [jbwhisper-community](https://github.com/gerrywalter-ai-engineering/jbwhisper-community) | Open-source edition of the interview-practice app (Apache-2.0) |
 
