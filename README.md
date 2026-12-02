@@ -36,7 +36,9 @@ My focus is the engineering around the model call: retrieval that finds the righ
 | [Hays / Matchbox](docs/case-studies/hays-matchbox.md) | Employee, Hays AG | Mar 2022 – Apr 2023 | Angular + Java / Spring Boot recruiting platform across three connected systems |
 | [Deutsche Telekom](docs/case-studies/deutsche-telekom.md) | Employee, Deutsche Telekom | May 2017 – Oct 2019 | Broadband provisioning (FlexProd) and first-level diagnostics (SKS-ES) |
 
-## Public code samples
+## Open-source projects
+
+TicketPilot and Belegprüfer are my own projects, published as open source only.
 
 | Repository | What it is |
 | --- | --- |
